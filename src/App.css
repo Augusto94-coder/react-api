@@ -1,0 +1,87 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 16px;
+  background-color: #3333337b ;
+}
+
+.actresses {
+  display: flex;
+  flex-wrap:wrap;
+  gap: 20px;
+  justify-content: center; 
+}
+
+.container > h1 {
+  margin: 0 0 16px;
+  font-size: 1.8rem;
+  
+}
+
+.actress-card {
+  width: 300px;
+  background-color: #fff;
+  border-radius: 12px;
+  
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+  margin: 10px;
+}
+
+.actress-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(255, 0, 0, 0.25);
+}
+
+.actress-image {
+  width: 100%;
+  height: 50%;
+  object-fit: cover;
+  
+}
+
+.actress-content {
+  padding: 15px;
+}
+
+.actress-name {
+  margin-bottom: 1rem;
+  font-size: 1.4em;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.actress-info {
+  margin-bottom: 1rem;
+  font-size: 0.9em;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.actress-bio {
+  margin-bottom: 1rem;
+  font-size: 0.95em;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.actress-awards h3 {
+  font-size: 1em;
+  margin-bottom: 5px;
+}
+
+.actress-awards ul {
+  padding-left: 18px;
+  margin: 0;
+}
+
+.actress-awards li {
+  font-size: 0.9em;
+  color: #444;
+}
